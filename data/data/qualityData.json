@@ -1,6 +1,6 @@
 {
     "quality": 1,
-    "lastUpdate": "2026-12-04T12:42:11.681Z",
+    "lastUpdate": "2026-12-05T03:42:18.44Z",
     "indices": {
         "quality": 1,
         "safety": 1
@@ -10,13 +10,13 @@
             "measure": "globalRadiation",
             "chart": {
                 "week": [
-                    18,
                     59,
                     52,
                     17,
                     10,
                     72,
-                    40
+                    40,
+                    18
                 ],
                 "month": [
                     52.0,
@@ -33,7 +33,7 @@
                     38.5,
                     34.5,
                     41.0,
-                    40.0
+                    29.0
                 ]
             }
         },
