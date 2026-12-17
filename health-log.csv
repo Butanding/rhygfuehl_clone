@@ -12,3 +12,4 @@ time_utc,source,status,previous_status,previous_minutes,data_time_utc,age_minute
 2026-11-27T06:02:46Z,weather,outage,delayed,30,2026-11-27T03:00:00Z,183,newest rain value too old
 2026-11-27T08:03:18Z,weather,ok,outage,121,2026-11-27T07:00:00Z,63,
 2026-12-17T14:34:37Z,level,delayed,ok,,2026-12-17T12:30:16Z,124,
+2026-12-17T18:31:01Z,level,outage,delayed,236,2026-12-17T12:30:16Z,361,
